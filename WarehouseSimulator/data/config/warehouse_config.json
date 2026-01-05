@@ -1,0 +1,49 @@
+{
+  "LeftShelfMaxX": 20,
+  "LeftShelfMaxY": 10,
+  "RightShelfMaxX": 20,
+  "RightShelfMaxY": 10,
+  "ChannelDepth": 10,
+  "InfeedPickupLocation": {
+    "Handedness": 0,
+    "X": -2,
+    "Y": 0
+  },
+  "InfeedLength": 10.0,
+  "InfeedSpeed": 0.5,
+  "OutputLocations": [
+    {
+      "Handedness": 0,
+      "X": -2,
+      "Y": 0
+    },
+    {
+      "Handedness": 0,
+      "X": -3,
+      "Y": 0
+    },
+    {
+      "Handedness": 0,
+      "X": -4,
+      "Y": 0
+    }
+  ],
+  "ElevatorConfig": {
+    "MaxSpeedX": 2.0,
+    "MaxSpeedY": 1.0,
+    "MaxSpeedZ": 0.5,
+    "AccelerationX": 1.0,
+    "AccelerationY": 0.8,
+    "AccelerationZ": 0.5,
+    "MaxCarryCapacity": 4,
+    "PickupTimePerItem": 2.0,
+    "DropoffTimePerItem": 2.0,
+    "WeightSpeedFactor": 0.0001,
+    "CellSize": 1.5
+  },
+  "ElevatorStartPosition": {
+    "Handedness": 0,
+    "X": -2,
+    "Y": 0
+  }
+}

@@ -1,0 +1,41 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+output/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sample data (optional - uncomment if you want to exclude generated data)
+# WarehouseSimulator/data/samples/*.tsv
