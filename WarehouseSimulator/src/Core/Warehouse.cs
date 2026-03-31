@@ -113,7 +113,7 @@ public class Warehouse
                 results.Add((coord, count));
         }
 
-        return results.OrderBy(r => r.Location.Y).ThenBy(r => r.Location.X).ToList();
+        return results.OrderBy(r => r.Item1.Y).ThenBy(r => r.Item1.X).ToList();
     }
 
     /// <summary>

@@ -87,7 +87,7 @@ public class DataReader
             }
         }
 
-        return items.OrderBy(x => x.CreateTime).ToList();
+        return items.OrderBy(x => x.Item2).ToList();
     }
 
     /// <summary>
